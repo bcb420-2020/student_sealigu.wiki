@@ -1,7 +1,7 @@
 # Table of Contents
-* [[My Info]]
-* [[Journal Entries]]
-* [[Insights]]
+* [My Info](# My Info)
+* [Journal Entries](# My Info)
+* [Insights](# My Info)
 
 # My Info
 * Name: Shiyun Tang
