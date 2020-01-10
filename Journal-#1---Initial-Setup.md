@@ -17,6 +17,7 @@
 2. Upgrade my laptop to Windows 10 Education.
 3. Then, can download Docker for Windows Desktop.
 4. Following the code from [Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile).
+5. Follow the documentation online to create the Docker image.
 - Save the Dockerfile under the course folder on my own laptop. 
 - ```{bash}
    mkdir BCB420_Docker
@@ -27,9 +28,14 @@
    # name the image
    docker build -t sealigu/initial
   ```
-5. Follow the documentation online to create the Docker image.
 6. Create a Docker container.
+```{bash}
+docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
+# create a new container
+```
 
 ### Conclusion 
+1. Docker is a useful tool that can keep the working environment consistent.
 
 ### Notes & Reference 
+1. https://docs.docker.com/engine/reference/commandline/create/
