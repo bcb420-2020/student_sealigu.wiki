@@ -1,6 +1,7 @@
 ## Journal #1 - Week 1 Initial Setup
 
 ### Table of Contents
+- [Objective](#Objectives)
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
