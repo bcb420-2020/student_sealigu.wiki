@@ -21,13 +21,15 @@
 5. Follow the documentation online to create the Docker image.
 - Save the Dockerfile under the course folder on my own laptop. 
 - ```{bash}
-   mkdir BCB420_Docker
-   cd BCB420_Docker
+   $ mkdir BCB420_Docker
+   $ cd BCB420_Docker
    # save Docker file under this folder
-   docker build .
+   $ docker build .
    # take some time to download the packages
-   # name the image
-   docker build -t sealigu/initial
+   $ docker images
+   REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
+   ubuntu                       18.04               549b9b86cb8d        3 weeks ago         64.2MB
+   bioconductor/release_core2   R3.6.0_Bioc3.9      e5eb471161f4        8 months ago        2.16GB
   ```
 6. Create a Docker container.
 ```{bash}
