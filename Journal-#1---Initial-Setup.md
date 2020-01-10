@@ -36,6 +36,7 @@ docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
 
 ### Conclusion 
 1. Docker is a useful tool that can keep the working environment consistent.
+2. Docker takes a pretty long time to create a new image.
 
 ### Notes & Reference 
 1. https://docs.docker.com/engine/reference/commandline/create/
