@@ -14,7 +14,8 @@
 
 ### Progress 
 1. The docker desktop cannot be downloaded in Windows 10 Home version.
-2.
+2. Download DockerToolbox instead of Docker Windows Desktop.
+3. Follow the documentation online to create the Docker image. 
 
 ### Conclusion 
 
