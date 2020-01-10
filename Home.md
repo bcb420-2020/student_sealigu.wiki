@@ -9,7 +9,7 @@
 - **Link to Course Repo**: https://github.com/bcb420-2020/student_sealigu
 
 # Journal Entries
-[Journal #1 - Initial Setup](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%231---Initial-Setup)
-[Journal #2](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%232)
+- [Journal #1 - Initial Setup](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%231---Initial-Setup)
+- [Journal #2](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%232)
 
 # Insights
