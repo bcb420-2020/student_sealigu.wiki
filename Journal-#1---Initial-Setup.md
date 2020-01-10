@@ -24,6 +24,8 @@
    # save Docker file under this folder
    docker build .
    # take some time to download the packages
+   # name the image
+   docker build -t sealigu/initial
   ```
 5. Follow the documentation online to create the Docker image.
 6. Create a Docker container.
