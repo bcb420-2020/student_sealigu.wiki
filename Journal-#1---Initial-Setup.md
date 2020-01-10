@@ -7,17 +7,18 @@
 
 ### Objectives
 1. Setup the student wiki page.
-2. Add wiki and student repo links to the course student wiki table
-3. Start course journal
-4. Download and install docker in the laptop
-5. Create a new image and container from BCB420 Dockerfile
+2. Add wiki and student repo links to the course student wiki table.
+3. Start a course journal.
+4. Download and install Docker on the laptop.
+5. Create a new image and container from BCB420 Dockerfile.
 
 ### Progress 
 1. The docker desktop cannot be downloaded in Windows 10 Home version.
-2. Download DockerToolbox instead of Docker Windows Desktop.
-3. The DockerToolbox has some issues that cannot set up correctly by default.
-4. Uninstall and reinstall the DockerToolbox again until the VirtualMachine does not have any bug.
-5. Follow the documentation online to create the Docker image. 
+2. Upgrade my laptop to Windows 10 Education.
+3. Then, can download Docker for Windows Desktop.
+4. Following the code from [Dockerfile](https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile).
+5. Follow the documentation online to create the Docker image.
+6. Create a Docker container.
 
 ### Conclusion 
 
