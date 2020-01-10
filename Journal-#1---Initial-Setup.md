@@ -33,8 +33,15 @@
   ```
 6. Create a Docker container.
 ```{bash}
-docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
+# docker create [OPTIONS] IMAGE [COMMAND] [ARG...]
 # create a new container
+$ docker create --name nico_test -p 80:80 bioconductor/release_core2:R3.6.0_Bioc3.9
+7b85ea9b6e8f7ac15ed0e41d3e4ff33ca5abcd6845d220dfe39ee28b76e5725b
+$ docker ps -a
+CONTAINER ID        IMAGE                                       COMMAND                  CREATED             STATUS                      PORTS               NAMES
+7b85ea9b6e8f        bioconductor/release_core2:R3.6.0_Bioc3.9   "/init"                  9 seconds ago       Created                                         nico_test
+c83941ff9096        e5eb471161f4                                "/bin/sh -c 'install…"   31 minutes ago      Exited (1) 10 minutes ago                       goofy_wing
+
 ```
 
 ### Conclusion 
