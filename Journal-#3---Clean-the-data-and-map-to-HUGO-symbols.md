@@ -1,11 +1,11 @@
-Journal #3
+Journal #3 - Clean the data and map to HUGO symbols
 
 ### Table of Contents
 - [Objective](#Objectives)
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: 
+- Date: Jan. 24, 2020
 
 ### Objectives
 
