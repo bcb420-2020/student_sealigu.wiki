@@ -5,7 +5,7 @@
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: Jan. 21, 2020
+- Date: Jan. 23, 2020
 
 ### Objectives
 1. Select an expression data set from GEO in NCBI. 
