@@ -29,5 +29,5 @@
 
 ### Notes & Reference
 1. https://risserlin.github.io/BCB420-lectures-public/lecture3_expression_analysis.html
-2. [GSE93759](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93759)
-3. https://www.ncbi.nlm.nih.gov/pubmed/30923315
+2. [GSE117951](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117951)
+3. https://www.ncbi.nlm.nih.gov/pubmed/31760908
