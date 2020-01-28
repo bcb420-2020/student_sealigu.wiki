@@ -5,7 +5,7 @@ Journal #3 - Clean the data and map to HUGO symbols
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: Jan. 24, 2020
+- Date: Jan. 26, 2020
 
 ### Objectives
 Develop the R code in the R Notebook.
@@ -14,7 +14,8 @@ Develop the R code in the R Notebook.
 1. Download the data directly from R code not just manually downloaded.
 2. Download the data only when necessary, do not re-download the data every time run the R Notebook.
 3. Access the data sets after downloading.
-4. Learn how to use the GEO2R
+4. Learn how to use the GEO2R.
+5. Go to the GEO2R in NCBI. Compare two or more groups of samples in order to identify genes that are differentially expressed across experimental conditions.  
 . Map rows to symbols.
 
 ### Conclusion
@@ -22,3 +23,4 @@ Develop the R code in the R Notebook.
 ### Notes & Reference
 1. https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set
 2. https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#how_to_use
+3. https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE117951
