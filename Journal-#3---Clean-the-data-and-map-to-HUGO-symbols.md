@@ -5,7 +5,7 @@ Journal #3 - Clean the data and map to HUGO symbols
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: Jan. 26, 2020
+- Date: Jan. 28, 2020
 
 ### Objectives
 Develop the R code in the R Notebook.
@@ -23,4 +23,5 @@ Develop the R code in the R Notebook.
 ### Notes & Reference
 1. https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set
 2. https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#how_to_use
-3. https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE117951
+3. https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41816
+4. https://risserlin.github.io/BCB420-lectures-public/lecture4_data_exploration_and_normalization.html#1
