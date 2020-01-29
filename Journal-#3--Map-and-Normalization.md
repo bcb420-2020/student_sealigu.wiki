@@ -1,4 +1,4 @@
-Journal #3 - Clean the data and map to HUGO symbols
+Journal #3 - Map and Normalization
 
 ### Table of Contents
 - [Objective](#Objectives)
