@@ -5,7 +5,7 @@ Journal #3 - Map and Normalization
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: Jan. 28, 2020
+- Date: Jan. 30, 2020
 
 ### Objectives
 Develop the R code in the R Notebook.
@@ -16,7 +16,9 @@ Develop the R code in the R Notebook.
 3. Access the data sets after downloading.
 4. Learn how to use the GEO2R.
 5. Go to the GEO2R in NCBI. Compare two or more groups of samples in order to identify genes that are differentially expressed across experimental conditions.  
-. Map rows to symbols.
+6. Map rows to symbols according to the human gene database directly from Bioconductor.
+7. For the final result, the row names are the HUGO gene symbol, the column names are the GSM--- reference.
+8. The table not only has the values, but also have the probe ids and Ensembl ids.
 
 ### Conclusion
 
