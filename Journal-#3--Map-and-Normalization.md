@@ -18,9 +18,13 @@ Develop the R code in the R Notebook.
 5. Go to the GEO2R in NCBI. Compare two or more groups of samples in order to identify genes that are differentially expressed across experimental conditions.  
 6. Map rows to symbols according to the human gene database directly from Bioconductor.
 7. For the final result, the row names are the HUGO gene symbol, the column names are the GSM--- reference.
-8. The table not only has the values, but also have the probe ids and Ensembl ids.
+8. The table not only has the values but also have the probe ids and Ensembl ids.
+9. Apply the normalization to the values.
+10. Have some plots as outputs.
 
 ### Conclusion
+1. The most confusing part is the mapping. I have many data that don't have any symbols to map according to the database.
+2. The normalization of data influences my output results, the boxplots can show the results inside the R Notebook.
 
 ### Notes & Reference
 1. https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#Select_an_Expression_Data_Set
