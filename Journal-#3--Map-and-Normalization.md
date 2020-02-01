@@ -20,7 +20,8 @@ Develop the R code in the R Notebook.
 7. For the final result, the row names are the HUGO gene symbol, the column names are the GSM--- reference.
 8. The table not only has the values but also have the probe ids and Ensembl ids.
 9. Apply the normalization to the values.
-10. Have some plots as outputs.
+10. The values are normalized by log2 already, but learn to normalize the data by myself from lecture slides.
+11. Have some plots as outputs.
 
 ### Conclusion
 1. The most confusing part is the mapping. I have many data that don't have any symbols to map according to the database.
