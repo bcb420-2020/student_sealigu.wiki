@@ -7,6 +7,7 @@
 - **Name**: Shiyun Tang
 - **GitHub Handle**: sealigu
 - **Link to Course Repo**: https://github.com/bcb420-2020/student_sealigu
+- **Link to A1**: [](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_sealigu/blob/master/Assignment-1.html)
 
 # Journal Entries
 - [Journal #4](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234)
