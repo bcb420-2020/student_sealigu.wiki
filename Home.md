@@ -11,7 +11,7 @@
 
 # Journal Entries
 - [Journal #5](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%235)
-- [Journal #4](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set)
+- [Journal #4 -  Annotation Data Set](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set)
 - [Journal #3 - Map and Normalization](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%233--Map-and-Normalization)
 - [Journal #2 - Select an Expression Data Set](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%232---Select-an-Expression-Data-Set)
 - [Journal #1 - Initial Setup](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%231---Initial-Setup)
