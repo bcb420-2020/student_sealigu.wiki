@@ -10,6 +10,7 @@
 - **Link to A1**: [A1](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_sealigu/blob/master/Assignment-1.html)
 
 # Journal Entries
+- [Journal #6](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%236)
 - [Journal #5](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%235)
 - [Journal #4 -  Annotation Data Set](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set)
 - [Journal #3 - Map and Normalization](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%233--Map-and-Normalization)
