@@ -11,7 +11,7 @@
 
 # Journal Entries
 - [Journal #6](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%236)
-- [Journal #5](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%235)
+- [Journal #5 - Homework Assignment: g:profiler Analysis](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%235---Homework-Assignment:-g:profiler-Analysis)
 - [Journal #4 -  Annotation Data Set](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set)
 - [Journal #3 - Map and Normalization](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%233--Map-and-Normalization)
 - [Journal #2 - Select an Expression Data Set](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%232---Select-an-Expression-Data-Set)
