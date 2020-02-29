@@ -12,11 +12,12 @@ To take the normalized expression data that was created in Assignment #1 and ran
 
 ### Progress
 #### Differential Gene Expression
-1. Calculate p-values for each of the genes in the expression set. How many genes were significantly differentially expressed? What thresholds did you use and why?  
-2. Multiple hypothesis testing - correct p-values using a multiple hypothesis correction methods. Which method did you use? And why? How many genes passed correction?  
+1. Calculate p-values for each of the genes in the expression set. Common thresholds p < 0.05
+2. Multiple hypothesis testing - correct p-values using a multiple hypothesis correction methods. 
 3. Show the amount of differentially expressed genes using an MA Plot or a Volcano plot. Highlight genes of interest.  
-4. Visualize top hits using a heatmap. Do you conditions cluster together?
+4. Visualize top hits using a heatmap.
 5. Make sure all your figures have proper heading and labels. Every figure included in the report should have a detailed figure legend.
+
 #### Thresholded over-representation analysis
 1. Which method did you choose and why?
 2. What annotation data did you use and why? What version of annotation are you using?
