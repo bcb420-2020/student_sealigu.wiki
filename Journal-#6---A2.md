@@ -5,7 +5,8 @@ Journal #6 - A2
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: 
+- Date: March 3rd. 2020
+- Link: [A2](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_sealigu/blob/master/A2_Shiyun.html)
 
 ### Objectives
 To take the normalized expression data that was created in Assignment #1 and rank your genes according to differential expression. Once the list is ranked then perform thresholded over-representation analysis to highlight dominant themes in the top set of genes.
