@@ -11,7 +11,8 @@
 - **Link to A2**: [A2](https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_sealigu/blob/master/A2_Shiyun.html)
 
 # Journal Entries
-- [Journal #7](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%237)
+- [Journal #8](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%238)
+- [Journal #7 - GSEA Practice](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%237)
 - [Journal #6 -A2](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%236---A2)
 - [Journal #5 - Homework Assignment: g:profiler Analysis](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%235---Homework-Assignment:-g:profiler-Analysis)
 - [Journal #4 -  Annotation Data Set](https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set)
