@@ -8,9 +8,10 @@ Journal #7 - GSEA Practice
 - Date: March 10. 2020
 
 ### Objectives
+Perform GSEA preranked analysis by given the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes. 
 
 ### Progress
-Answer the following answers:  
+Answer the following questions:  
 1. Explain the reasons for using each of the above parameters.
 2. What is the top gene set returned for the Mesenchymal sub type?   
 3. What is the top gene set returned for the Immunoreactive subtype?   
