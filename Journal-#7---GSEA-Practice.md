@@ -1,11 +1,11 @@
-Journal #7
+Journal #7 - GSEA Practice
 
 ### Table of Contents
 - [Objective](#Objectives)
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: 
+- Date: March 10. 2020
 
 ### Objectives
 
