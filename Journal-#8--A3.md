@@ -1,4 +1,4 @@
-Journal #8
+Journal #8 -A3
 
 ### Table of Contents
 - [Objective](#Objectives)
@@ -8,7 +8,7 @@ Journal #8
 - Date: 
 
 ### Objectives
-
+Finish the assignment 3.
 
 ### Progress
 
