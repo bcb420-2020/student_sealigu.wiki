@@ -5,15 +5,32 @@ Journal #8 -A3
 - [Progress](#Progress)
 - [Conclusion](#Conclusion)
 - [Notes & Reference](#Notes&Reference)
-- Date: 
+- Date: March 31, 2020
 
 ### Objectives
-Finish the assignment 3.
+Take the ranked gene list from assignment 2 and perform non-threshold pathway analysis. Then summarize the results using GSEA and Cytoscape enrichment map.
 
 ### Progress
+#### GSEA
 1. The gene ranked lists were created from A2.
-2. Run GSEA preranked, import your ranked gene lists and all the the GO pathways to get the results.
-3.
+2. Load the rank file GSE41816_rank_genes.rnk and Bader lab human_GOPB_AllPathways_no_GO_iea_March_01_2020_symbol.gmt and run the preranked with permutation = 1000, no collapse, max = 200, min = 15.
+3. Save the results into data folder as full_genes.GseaPreranked.1585162663644.
+4. Navigate to the index.html from the GSEA result folder.
+* POS top term:  
+1. REGULATION OF BLOOD COAGULATION%GOBP%GO:0030193
+2. size: 71; ES: 0.83; NES: 1.96; NOM p-val: 0.000; FDR q-val: 0.000; FWER p-val: 0.000;
+* NEG top term:
+1. OXIDATIVE STRESS INDUCED SENESCENCE%REACTOME%R-HSA-2559580.3
+2. size: 105; ES: -0.72; NES:-1.95; NOM p-val: 0.000; FDR q-val: 0.014; FWER p-val: 0.015;
+  
+#### Cytoscape
+1. Create enrichment map by Cytoscape, import the GSEA resutls into Cytoscape, FDR set to 0.01.
+2. There are 9 nodes and 9 edges in the resulting map.
+3. Use app -> auto annotate defining the clusters.
+4. Add legends. 
+
+#### Post Analysis
+
 ### Conclusion
 
 ### Notes & Reference
