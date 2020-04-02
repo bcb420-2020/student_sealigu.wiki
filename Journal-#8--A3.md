@@ -36,3 +36,8 @@ Take the ranked gene list from assignment 2 and perform non-threshold pathway an
 ### Conclusion
 
 ### Notes & Reference
+1. D. Merico, R. Isserlin, O. Stueker, A. Emili, and G. D. Bader, "Enrichment Map: A Network-Based Method for Gene-Set Enrichment Visualization and Interpretation," PLoS ONE, vol. 5, no. 11, p. e13984, Nov. 2010, doi: 10.1371/journal.pone.0013984.
+
+2. J. Reimand et al., "Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap," Nat Protoc, vol. 14, no. 2, pp. 482-517, Feb. 2019, doi: 10.1038/s41596-018-0103-9.
+
+3. A. Subramanian et al., "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles," Proceedings of the National Academy of Sciences, vol. 102, no. 43, pp. 15545-15550, Oct. 2005, doi: 10.1073/pnas.0506580102.
