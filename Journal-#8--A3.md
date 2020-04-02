@@ -24,12 +24,14 @@ Take the ranked gene list from assignment 2 and perform non-threshold pathway an
 2. size: 105; ES: -0.72; NES:-1.95; NOM p-val: 0.000; FDR q-val: 0.014; FWER p-val: 0.015;
   
 #### Cytoscape
-1. Create enrichment map by Cytoscape, import the GSEA resutls into Cytoscape, FDR set to 0.01.
+1. Create an enrichment map by Cytoscape, import the GSEA results into Cytoscape, FDR set to 0.01.
 2. There are 9 nodes and 9 edges in the resulting map.
 3. Use app -> auto annotate defining the clusters.
 4. Add legends. 
 
 #### Post Analysis
+1. Find out the dark matters for the enrichment map results.
+2. Many genes do not pass the threshold.
 
 ### Conclusion
 
